@@ -1,6 +1,2 @@
-aws_cdk.aws_ecs_patterns
-aws_cdk.aws_ec2
-aws_cdk.aws_ecs
-aws_cdk.aws_ecs_patterns
-aws_cdk.aws_servicediscovery
-aws_cdk.core
+aws-cdk-lib==2.278.0
+constructs==10.8.1
